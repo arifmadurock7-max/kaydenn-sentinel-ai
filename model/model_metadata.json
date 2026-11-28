@@ -1,0 +1,43 @@
+{
+  "project": "Kaydenn Sentinel AI",
+  "model_type": "TF-IDF character n-grams + SGDClassifier",
+  "label_mapping": {
+    "0": "AMAN",
+    "1": "RENTAN"
+  },
+  "text_format": "[LANGUAGE] {language} [CODE] {source_code}",
+  "vectorizer": {
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "training_samples": 134448,
+  "validation_samples": 15883,
+  "test_samples": 15956,
+  "languages": [
+    "C",
+    "C#",
+    "C++",
+    "Fortran",
+    "Go",
+    "Java",
+    "JavaScript",
+    "Kotlin",
+    "PHP",
+    "Python",
+    "Ruby",
+    "Swift",
+    "unknown"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8492730007520682,
+    "precision_rentan": 0.2717931720251906,
+    "recall_rentan": 0.7976653696498055,
+    "f1_rentan": 0.4054388133498146
+  }
+}

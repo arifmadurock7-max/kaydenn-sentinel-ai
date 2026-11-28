@@ -1,0 +1,7 @@
+.venv/
+.env
+dataset/
+*.pt
+*.pth
+*.pkl
+*.parquet
